@@ -26,6 +26,15 @@ Default: run the CLI skill. Use the REST API or MCP server only when the CLI can
   [Replay QA GitHub App](https://qa.replay.io/api/v1/skills/github-app/SKILL.md)
 - Missing a capability? Tell the Replay team on Discord: https://www.replay.io/discord
 
+### Project setup: ask before the first run
+
+When setting up a new Replay QA project, ask the user to choose testing depth,
+which polish passes to include, whether to include a security scan, how often
+to test, and whether GitHub should trigger tests. Ask the unanswered questions
+together and wait for the reply before starting the first run. Reuse choices
+the user already gave you. For an existing project, use its saved settings
+unless the user asks to change them.
+
 ## Documentation
 
 This documentation site is the canonical reference for Replay QA. Start here:
